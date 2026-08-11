@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the paper below."
+title: "Feat2Pack: a classifier-directed feature-to-packet translation operator"
+abstract: >-
+  Reproducibility artifact for a study of when feature-space adversarial
+  perturbations against ML-based network intrusion detection can be realized
+  as valid network packets.
+type: software
+license: MIT
+repository-code: "https://github.com/USERNAME/feat2pack"
+keywords:
+  - adversarial machine learning
+  - network intrusion detection
+  - IoT security
+  - realizability
+authors:
+  - family-names: "Hasan"
+    given-names: "Md Mehedi"
+    affiliation: "Charles Sturt University"
+  - family-names: "Islam"
+    given-names: "Rafiqul"
+    affiliation: "Charles Sturt University"
+  - family-names: "Mamun"
+    given-names: "Quazi"
+    affiliation: "Charles Sturt University"
+  - family-names: "Islam"
+    given-names: "Md Zahidul"
+    affiliation: "Charles Sturt University"
+  - family-names: "Gao"
+    given-names: "Junbin"
+    affiliation: "Charles Sturt University"
+preferred-citation:
+  type: article
+  title: >-
+    Realizable Adversarial Evasion of Machine-Learning-Based Network
+    Intrusion Detection at the IoT Edge
+  journal: "IEEE Internet of Things Journal"
+  year: 2026
+  status: submitted
+  authors:
+    - family-names: "Hasan"
+      given-names: "Md Mehedi"
+      affiliation: "Charles Sturt University"
+    - family-names: "Islam"
+      given-names: "Rafiqul"
+      affiliation: "Charles Sturt University"
+    - family-names: "Mamun"
+      given-names: "Quazi"
+      affiliation: "Charles Sturt University"
+    - family-names: "Islam"
+      given-names: "Md Zahidul"
+      affiliation: "Charles Sturt University"
+    - family-names: "Gao"
+      given-names: "Junbin"
+      affiliation: "Charles Sturt University"

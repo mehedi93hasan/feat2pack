@@ -1,0 +1,14 @@
+# Feat2Pack artifact — pinned to major versions known to work.
+numpy>=1.24,<3
+pandas>=2.0,<3
+scikit-learn>=1.3,<2
+scapy>=2.5,<3
+torch>=2.0
+xgboost>=1.7,<3
+nfstream>=6.5,<7      # NFStream extractor (CIC-IDS2017, Edge-IIoTset)
+psutil>=5.9           # edge benchmark memory reporting
+
+# External, NOT pip-installable:
+#   tshark  — Wireshark CLI, must be on PATH or set $TSHARK
+#   argus + ra — UNSW-NB15 only; on Windows invoked through WSL:
+#       wsl sudo apt install -y argus-server argus-clients
