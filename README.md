@@ -2,14 +2,16 @@
 
 Reproducibility artifact for the paper *"Realizable Adversarial Evasion of
 Machine-Learning-Based Network Intrusion Detection at the IoT Edge"*
-(submitted to IEEE Internet of Things Journal). The manuscript source is
-included in [`paper/main.tex`](paper/main.tex).
+(submitted to IEEE Internet of Things Journal). 
 
 Feature-space adversarial attacks against ML-NIDS report evasion rates near
 100%. This artifact reproduces our central result: **most of those
 perturbations cannot be compiled into valid network packets**, and realizable
 evasion is *bimodal* — an attack either translates almost perfectly or almost
 not at all.
+
+<img width="2816" height="1313" alt="fig_1_v1" src="https://github.com/user-attachments/assets/5546f49f-04d5-41da-8214-4c36c13657c1" />
+
 
 ---
 
